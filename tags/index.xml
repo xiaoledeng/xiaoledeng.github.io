@@ -12,14 +12,49 @@
 			<copyright>2012 – 2026 © [Xiao-Le DENG](https://xiaoledeng.github.io) · Powered by [Simple Style](https://github.com/xiaoledeng/simple-style)</copyright>
 		
 		
-			<lastBuildDate>Thu, 26 Nov 2026 08:00:00 +0200</lastBuildDate>
+			<lastBuildDate>Thu, 03 Dec 2026 08:00:00 +0200</lastBuildDate>
 		
 			<atom:link href="https://xiaoledeng.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>English</title>
 				<link>https://xiaoledeng.github.io/tags/english/</link>
-				<pubDate>Thu, 26 Nov 2026 08:00:00 +0200</pubDate>
+				<pubDate>Thu, 03 Dec 2026 08:00:00 +0200</pubDate>
 				<guid>https://xiaoledeng.github.io/tags/english/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Food</title>
+				<link>https://xiaoledeng.github.io/tags/food/</link>
+				<pubDate>Mon, 30 Nov 2026 11:48:11 +0100</pubDate>
+				<guid>https://xiaoledeng.github.io/tags/food/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Germany</title>
+				<link>https://xiaoledeng.github.io/tags/germany/</link>
+				<pubDate>Mon, 30 Nov 2026 11:48:11 +0100</pubDate>
+				<guid>https://xiaoledeng.github.io/tags/germany/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Ideas</title>
+				<link>https://xiaoledeng.github.io/tags/ideas/</link>
+				<pubDate>Mon, 30 Nov 2026 01:00:00 +0100</pubDate>
+				<guid>https://xiaoledeng.github.io/tags/ideas/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Life</title>
+				<link>https://xiaoledeng.github.io/tags/life/</link>
+				<pubDate>Mon, 30 Nov 2026 01:00:00 +0100</pubDate>
+				<guid>https://xiaoledeng.github.io/tags/life/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Summary</title>
+				<link>https://xiaoledeng.github.io/tags/summary/</link>
+				<pubDate>Mon, 30 Nov 2026 01:00:00 +0100</pubDate>
+				<guid>https://xiaoledeng.github.io/tags/summary/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -149,38 +184,10 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Ideas</title>
-				<link>https://xiaoledeng.github.io/tags/ideas/</link>
-				<pubDate>Sat, 31 Oct 2026 10:21:04 +0200</pubDate>
-				<guid>https://xiaoledeng.github.io/tags/ideas/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Life</title>
-				<link>https://xiaoledeng.github.io/tags/life/</link>
-				<pubDate>Sat, 31 Oct 2026 10:21:04 +0200</pubDate>
-				<guid>https://xiaoledeng.github.io/tags/life/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Summary</title>
-				<link>https://xiaoledeng.github.io/tags/summary/</link>
-				<pubDate>Sat, 31 Oct 2026 10:21:04 +0200</pubDate>
-				<guid>https://xiaoledeng.github.io/tags/summary/</guid>
-				<description></description>
-			</item>
-			<item>
 				<title>Radio</title>
 				<link>https://xiaoledeng.github.io/tags/radio/</link>
 				<pubDate>Tue, 27 Oct 2026 15:14:00 +0100</pubDate>
 				<guid>https://xiaoledeng.github.io/tags/radio/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Germany</title>
-				<link>https://xiaoledeng.github.io/tags/germany/</link>
-				<pubDate>Wed, 21 Oct 2026 10:16:49 +0200</pubDate>
-				<guid>https://xiaoledeng.github.io/tags/germany/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -251,13 +258,6 @@
 				<link>https://xiaoledeng.github.io/tags/festival/</link>
 				<pubDate>Thu, 16 Jul 2026 12:33:02 +0200</pubDate>
 				<guid>https://xiaoledeng.github.io/tags/festival/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Food</title>
-				<link>https://xiaoledeng.github.io/tags/food/</link>
-				<pubDate>Thu, 02 Jul 2026 09:56:37 +0200</pubDate>
-				<guid>https://xiaoledeng.github.io/tags/food/</guid>
 				<description></description>
 			</item>
 			<item>
