@@ -12,14 +12,35 @@
 			<copyright>2012 – 2026 © [Xiao-Le DENG](https://xiaoledeng.github.io) · Powered by [Simple Style](https://github.com/xiaoledeng/simple-style)</copyright>
 		
 		
-			<lastBuildDate>Wed, 09 Dec 2026 10:25:54 +0100</lastBuildDate>
+			<lastBuildDate>Mon, 14 Dec 2026 16:12:28 +0100</lastBuildDate>
 		
 			<atom:link href="https://xiaoledeng.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
 			<item>
+				<title>ChineseAstronomy</title>
+				<link>https://xiaoledeng.github.io/tags/chineseastronomy/</link>
+				<pubDate>Mon, 14 Dec 2026 16:12:28 +0100</pubDate>
+				<guid>https://xiaoledeng.github.io/tags/chineseastronomy/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Dao</title>
+				<link>https://xiaoledeng.github.io/tags/dao/</link>
+				<pubDate>Mon, 14 Dec 2026 16:12:28 +0100</pubDate>
+				<guid>https://xiaoledeng.github.io/tags/dao/</guid>
+				<description></description>
+			</item>
+			<item>
 				<title>Essay</title>
 				<link>https://xiaoledeng.github.io/tags/essay/</link>
-				<pubDate>Wed, 09 Dec 2026 10:25:54 +0100</pubDate>
+				<pubDate>Mon, 14 Dec 2026 16:12:28 +0100</pubDate>
 				<guid>https://xiaoledeng.github.io/tags/essay/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>OriginalPoem</title>
+				<link>https://xiaoledeng.github.io/tags/originalpoem/</link>
+				<pubDate>Mon, 14 Dec 2026 16:12:28 +0100</pubDate>
+				<guid>https://xiaoledeng.github.io/tags/originalpoem/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -27,13 +48,6 @@
 				<link>https://xiaoledeng.github.io/tags/iching/</link>
 				<pubDate>Wed, 09 Dec 2026 10:25:54 +0100</pubDate>
 				<guid>https://xiaoledeng.github.io/tags/iching/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>OriginalPoem</title>
-				<link>https://xiaoledeng.github.io/tags/originalpoem/</link>
-				<pubDate>Wed, 09 Dec 2026 10:25:54 +0100</pubDate>
-				<guid>https://xiaoledeng.github.io/tags/originalpoem/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -111,13 +125,6 @@
 				<link>https://xiaoledeng.github.io/tags/humboldt/</link>
 				<pubDate>Wed, 25 Nov 2026 11:28:03 +0100</pubDate>
 				<guid>https://xiaoledeng.github.io/tags/humboldt/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>ChineseAstronomy</title>
-				<link>https://xiaoledeng.github.io/tags/chineseastronomy/</link>
-				<pubDate>Tue, 24 Nov 2026 16:02:30 +0100</pubDate>
-				<guid>https://xiaoledeng.github.io/tags/chineseastronomy/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -209,13 +216,6 @@
 				<link>https://xiaoledeng.github.io/tags/chineseclassics/</link>
 				<pubDate>Thu, 15 Oct 2026 06:14:40 +0200</pubDate>
 				<guid>https://xiaoledeng.github.io/tags/chineseclassics/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Dao</title>
-				<link>https://xiaoledeng.github.io/tags/dao/</link>
-				<pubDate>Thu, 15 Oct 2026 06:14:40 +0200</pubDate>
-				<guid>https://xiaoledeng.github.io/tags/dao/</guid>
 				<description></description>
 			</item>
 			<item>
