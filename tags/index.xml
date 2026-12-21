@@ -12,9 +12,30 @@
 			<copyright>2012 – 2026 © [Xiao-Le DENG](https://xiaoledeng.github.io) · Powered by [Simple Style](https://github.com/xiaoledeng/simple-style)</copyright>
 		
 		
-			<lastBuildDate>Mon, 14 Dec 2026 16:12:28 +0100</lastBuildDate>
+			<lastBuildDate>Mon, 21 Dec 2026 10:09:19 +0100</lastBuildDate>
 		
 			<atom:link href="https://xiaoledeng.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Experiences</title>
+				<link>https://xiaoledeng.github.io/tags/experiences/</link>
+				<pubDate>Mon, 21 Dec 2026 10:09:19 +0100</pubDate>
+				<guid>https://xiaoledeng.github.io/tags/experiences/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Humboldt</title>
+				<link>https://xiaoledeng.github.io/tags/humboldt/</link>
+				<pubDate>Mon, 21 Dec 2026 10:09:19 +0100</pubDate>
+				<guid>https://xiaoledeng.github.io/tags/humboldt/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Notes</title>
+				<link>https://xiaoledeng.github.io/tags/notes/</link>
+				<pubDate>Mon, 21 Dec 2026 10:09:19 +0100</pubDate>
+				<guid>https://xiaoledeng.github.io/tags/notes/</guid>
+				<description></description>
+			</item>
 			<item>
 				<title>ChineseAstronomy</title>
 				<link>https://xiaoledeng.github.io/tags/chineseastronomy/</link>
@@ -107,24 +128,10 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Experiences</title>
-				<link>https://xiaoledeng.github.io/tags/experiences/</link>
-				<pubDate>Wed, 25 Nov 2026 16:05:00 +0100</pubDate>
-				<guid>https://xiaoledeng.github.io/tags/experiences/</guid>
-				<description></description>
-			</item>
-			<item>
 				<title>Geodesy</title>
 				<link>https://xiaoledeng.github.io/tags/geodesy/</link>
 				<pubDate>Wed, 25 Nov 2026 16:05:00 +0100</pubDate>
 				<guid>https://xiaoledeng.github.io/tags/geodesy/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Humboldt</title>
-				<link>https://xiaoledeng.github.io/tags/humboldt/</link>
-				<pubDate>Wed, 25 Nov 2026 11:28:03 +0100</pubDate>
-				<guid>https://xiaoledeng.github.io/tags/humboldt/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -146,13 +153,6 @@
 				<link>https://xiaoledeng.github.io/tags/unix/</link>
 				<pubDate>Mon, 16 Nov 2026 16:49:25 +0100</pubDate>
 				<guid>https://xiaoledeng.github.io/tags/unix/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Notes</title>
-				<link>https://xiaoledeng.github.io/tags/notes/</link>
-				<pubDate>Thu, 12 Nov 2026 16:56:05 +0100</pubDate>
-				<guid>https://xiaoledeng.github.io/tags/notes/</guid>
 				<description></description>
 			</item>
 			<item>
