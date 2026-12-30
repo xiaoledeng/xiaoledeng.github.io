@@ -12,9 +12,30 @@
 			<copyright>2012 – 2026 © [Xiao-Le DENG](https://xiaoledeng.github.io) · Powered by [Simple Style](https://github.com/xiaoledeng/simple-style)</copyright>
 		
 		
-			<lastBuildDate>Tue, 22 Dec 2026 10:13:00 +0100</lastBuildDate>
+			<lastBuildDate>Wed, 30 Dec 2026 15:40:00 +0100</lastBuildDate>
 		
 			<atom:link href="https://xiaoledeng.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Destiny</title>
+				<link>https://xiaoledeng.github.io/tags/destiny/</link>
+				<pubDate>Wed, 30 Dec 2026 15:40:00 +0100</pubDate>
+				<guid>https://xiaoledeng.github.io/tags/destiny/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Essay</title>
+				<link>https://xiaoledeng.github.io/tags/essay/</link>
+				<pubDate>Wed, 30 Dec 2026 15:40:00 +0100</pubDate>
+				<guid>https://xiaoledeng.github.io/tags/essay/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>OriginalPoem</title>
+				<link>https://xiaoledeng.github.io/tags/originalpoem/</link>
+				<pubDate>Wed, 30 Dec 2026 15:40:00 +0100</pubDate>
+				<guid>https://xiaoledeng.github.io/tags/originalpoem/</guid>
+				<description></description>
+			</item>
 			<item>
 				<title>Dao</title>
 				<link>https://xiaoledeng.github.io/tags/dao/</link>
@@ -23,24 +44,10 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Essay</title>
-				<link>https://xiaoledeng.github.io/tags/essay/</link>
-				<pubDate>Tue, 22 Dec 2026 10:13:00 +0100</pubDate>
-				<guid>https://xiaoledeng.github.io/tags/essay/</guid>
-				<description></description>
-			</item>
-			<item>
 				<title>IChing</title>
 				<link>https://xiaoledeng.github.io/tags/iching/</link>
 				<pubDate>Tue, 22 Dec 2026 10:13:00 +0100</pubDate>
 				<guid>https://xiaoledeng.github.io/tags/iching/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>OriginalPoem</title>
-				<link>https://xiaoledeng.github.io/tags/originalpoem/</link>
-				<pubDate>Tue, 22 Dec 2026 10:13:00 +0100</pubDate>
-				<guid>https://xiaoledeng.github.io/tags/originalpoem/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -160,13 +167,6 @@
 				<link>https://xiaoledeng.github.io/tags/unix/</link>
 				<pubDate>Mon, 16 Nov 2026 16:49:25 +0100</pubDate>
 				<guid>https://xiaoledeng.github.io/tags/unix/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Destiny</title>
-				<link>https://xiaoledeng.github.io/tags/destiny/</link>
-				<pubDate>Wed, 11 Nov 2026 00:01:00 +0100</pubDate>
-				<guid>https://xiaoledeng.github.io/tags/destiny/</guid>
 				<description></description>
 			</item>
 			<item>
