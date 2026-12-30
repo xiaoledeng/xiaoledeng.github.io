@@ -2,6 +2,27 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://xiaoledeng.github.io/2026/12/30/mac-remote-ubuntu/</loc>
+    <lastmod>2026-12-30T16:40:00+01:00</lastmod>
+  </url><url>
+    <loc>https://xiaoledeng.github.io/tags/macos/</loc>
+    <lastmod>2026-12-30T16:40:00+01:00</lastmod>
+  </url><url>
+    <loc>https://xiaoledeng.github.io/post/</loc>
+    <lastmod>2026-12-30T16:40:00+01:00</lastmod>
+  </url><url>
+    <loc>https://xiaoledeng.github.io/tags/</loc>
+    <lastmod>2026-12-30T16:40:00+01:00</lastmod>
+  </url><url>
+    <loc>https://xiaoledeng.github.io/tags/ubuntu/</loc>
+    <lastmod>2026-12-30T16:40:00+01:00</lastmod>
+  </url><url>
+    <loc>https://xiaoledeng.github.io/tags/unix/</loc>
+    <lastmod>2026-12-30T16:40:00+01:00</lastmod>
+  </url><url>
+    <loc>https://xiaoledeng.github.io/</loc>
+    <lastmod>2026-12-30T16:40:00+01:00</lastmod>
+  </url><url>
     <loc>https://xiaoledeng.github.io/tags/destiny/</loc>
     <lastmod>2026-12-30T15:40:00+01:00</lastmod>
   </url><url>
@@ -9,15 +30,6 @@
     <lastmod>2026-12-30T15:40:00+01:00</lastmod>
   </url><url>
     <loc>https://xiaoledeng.github.io/tags/originalpoem/</loc>
-    <lastmod>2026-12-30T15:40:00+01:00</lastmod>
-  </url><url>
-    <loc>https://xiaoledeng.github.io/post/</loc>
-    <lastmod>2026-12-30T15:40:00+01:00</lastmod>
-  </url><url>
-    <loc>https://xiaoledeng.github.io/tags/</loc>
-    <lastmod>2026-12-30T15:40:00+01:00</lastmod>
-  </url><url>
-    <loc>https://xiaoledeng.github.io/</loc>
     <lastmod>2026-12-30T15:40:00+01:00</lastmod>
   </url><url>
     <loc>https://xiaoledeng.github.io/2026/12/30/year-end/</loc>
@@ -125,13 +137,7 @@
     <loc>https://xiaoledeng.github.io/tags/ai/</loc>
     <lastmod>2026-11-16T16:49:25+01:00</lastmod>
   </url><url>
-    <loc>https://xiaoledeng.github.io/tags/macos/</loc>
-    <lastmod>2026-11-16T16:49:25+01:00</lastmod>
-  </url><url>
     <loc>https://xiaoledeng.github.io/2026/11/16/macos-27.2/</loc>
-    <lastmod>2026-11-16T16:49:25+01:00</lastmod>
-  </url><url>
-    <loc>https://xiaoledeng.github.io/tags/unix/</loc>
     <lastmod>2026-11-16T16:49:25+01:00</lastmod>
   </url><url>
     <loc>https://xiaoledeng.github.io/2026/11/14/situ-huabao/</loc>
@@ -1278,9 +1284,6 @@
     <lastmod>2025-11-14T03:24:17+01:00</lastmod>
   </url><url>
     <loc>https://xiaoledeng.github.io/2025/11/13/macos-ubuntu-task-spooler/</loc>
-    <lastmod>2025-11-13T09:19:18+01:00</lastmod>
-  </url><url>
-    <loc>https://xiaoledeng.github.io/tags/ubuntu/</loc>
     <lastmod>2025-11-13T09:19:18+01:00</lastmod>
   </url><url>
     <loc>https://xiaoledeng.github.io/2025/11/13/qiuyeoucheng/</loc>

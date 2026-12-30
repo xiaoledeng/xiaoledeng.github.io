@@ -12,9 +12,16 @@
 			<copyright>2012 – 2026 © [Xiao-Le DENG](https://xiaoledeng.github.io) · Powered by [Simple Style](https://github.com/xiaoledeng/simple-style)</copyright>
 		
 		
-			<lastBuildDate>Mon, 16 Nov 2026 16:49:25 +0100</lastBuildDate>
+			<lastBuildDate>Wed, 30 Dec 2026 16:40:00 +0100</lastBuildDate>
 		
 			<atom:link href="https://xiaoledeng.github.io/tags/unix/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Mac 远程连接 Ubuntu 24.04 默认桌面</title>
+				<link>https://xiaoledeng.github.io/2026/12/30/mac-remote-ubuntu/</link>
+				<pubDate>Wed, 30 Dec 2026 16:40:00 +0100</pubDate>
+				<guid>https://xiaoledeng.github.io/2026/12/30/mac-remote-ubuntu/</guid>
+				<description>&lt;h1 id=&#34;1-引言&#34;&gt;1. 引言&lt;/h1&gt;&#xA;&lt;p&gt;使用 macOS 上的 &lt;strong&gt;Windows App&lt;/strong&gt; 远程连接 Ubuntu 时，传统的 &lt;code&gt;xrdp&lt;/code&gt; + XFCE 方案，常导致默认桌面（GNOME）下安装的软件（如 Chrome ）因会话或密钥环隔离无法打开。&lt;/p&gt;&#xA;&lt;p&gt;直接启用 Ubuntu 24.04 原生 &lt;strong&gt;Desktop Sharing&lt;/strong&gt;，即可从 Mac mini 和 MacBook Pro 直连默认桌面。&lt;/p&gt;&#xA;&lt;h1 id=&#34;2-ubuntu-端开启桌面共享&#34;&gt;2. Ubuntu 端开启桌面共享&lt;/h1&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;在默认桌面打开 &lt;strong&gt;Settings → System → Remote Desktop → Desktop Sharing&lt;/strong&gt;。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;打开开关，勾选允许远程控制，记下界面显示的 &lt;strong&gt;User Name&lt;/strong&gt; 和 &lt;strong&gt;Password&lt;/strong&gt;（远程专用凭据，与系统密码不同）。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;若之前装过 &lt;code&gt;xrdp&lt;/code&gt; 占用 &lt;code&gt;3389&lt;/code&gt; 端口，先停用：&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;background-color:#f0f3f3;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;sudo systemctl disable --now xrdp&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;ol start=&#34;4&#34;&gt;&#xA;&lt;li&gt;若开启了 &lt;code&gt;ufw&lt;/code&gt; 防火墙，放行 RDP 端口（默认 &lt;code&gt;3389&lt;/code&gt;，冲突时可能为 &lt;code&gt;3390&lt;/code&gt;）：&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;background-color:#f0f3f3;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;sudo ufw allow 3389:3390/tcp&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;ol start=&#34;5&#34;&gt;&#xA;&lt;li&gt;检查服务监听状态，确认 &lt;code&gt;gnome-remote-desktop&lt;/code&gt; 已运行：&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;background-color:#f0f3f3;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;ss -tlnp | grep -E &lt;span style=&#34;color:#c30&#34;&gt;&amp;#39;3389|3390&amp;#39;&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h1 id=&#34;3-mac-端连接&#34;&gt;3. Mac 端连接&lt;/h1&gt;&#xA;&lt;p&gt;在 &lt;strong&gt;Mac mini&lt;/strong&gt; 或 &lt;strong&gt;MacBook Pro&lt;/strong&gt; 上：&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>macOS 27.0升级到27.2的变化</title>
 				<link>https://xiaoledeng.github.io/2026/11/16/macos-27.2/</link>

@@ -12,9 +12,30 @@
 			<copyright>2012 – 2026 © [Xiao-Le DENG](https://xiaoledeng.github.io) · Powered by [Simple Style](https://github.com/xiaoledeng/simple-style)</copyright>
 		
 		
-			<lastBuildDate>Wed, 30 Dec 2026 15:40:00 +0100</lastBuildDate>
+			<lastBuildDate>Wed, 30 Dec 2026 16:40:00 +0100</lastBuildDate>
 		
 			<atom:link href="https://xiaoledeng.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>MacOS</title>
+				<link>https://xiaoledeng.github.io/tags/macos/</link>
+				<pubDate>Wed, 30 Dec 2026 16:40:00 +0100</pubDate>
+				<guid>https://xiaoledeng.github.io/tags/macos/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Ubuntu</title>
+				<link>https://xiaoledeng.github.io/tags/ubuntu/</link>
+				<pubDate>Wed, 30 Dec 2026 16:40:00 +0100</pubDate>
+				<guid>https://xiaoledeng.github.io/tags/ubuntu/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Unix</title>
+				<link>https://xiaoledeng.github.io/tags/unix/</link>
+				<pubDate>Wed, 30 Dec 2026 16:40:00 +0100</pubDate>
+				<guid>https://xiaoledeng.github.io/tags/unix/</guid>
+				<description></description>
+			</item>
 			<item>
 				<title>Destiny</title>
 				<link>https://xiaoledeng.github.io/tags/destiny/</link>
@@ -153,20 +174,6 @@
 				<link>https://xiaoledeng.github.io/tags/ai/</link>
 				<pubDate>Mon, 16 Nov 2026 16:49:25 +0100</pubDate>
 				<guid>https://xiaoledeng.github.io/tags/ai/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>MacOS</title>
-				<link>https://xiaoledeng.github.io/tags/macos/</link>
-				<pubDate>Mon, 16 Nov 2026 16:49:25 +0100</pubDate>
-				<guid>https://xiaoledeng.github.io/tags/macos/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Unix</title>
-				<link>https://xiaoledeng.github.io/tags/unix/</link>
-				<pubDate>Mon, 16 Nov 2026 16:49:25 +0100</pubDate>
-				<guid>https://xiaoledeng.github.io/tags/unix/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -328,13 +335,6 @@
 				<link>https://xiaoledeng.github.io/tags/booklist/</link>
 				<pubDate>Wed, 31 Dec 2025 10:31:14 +0100</pubDate>
 				<guid>https://xiaoledeng.github.io/tags/booklist/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Ubuntu</title>
-				<link>https://xiaoledeng.github.io/tags/ubuntu/</link>
-				<pubDate>Thu, 13 Nov 2025 09:19:18 +0100</pubDate>
-				<guid>https://xiaoledeng.github.io/tags/ubuntu/</guid>
 				<description></description>
 			</item>
 			<item>

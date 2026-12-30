@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh">
+
+
+
+<aside data-pagefind-ignore>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-site-verification" content="wVu0YjRHHVQnFGYaFYxdYucVcQMkAa11hcJpD_EARdY">
+<meta name="author" content="X.L. Deng">
+<meta name="referrer" content="always">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.2/MathJax.js?config=TeX-MML-AM_SVG"></script><title>Mac 远程连接 Ubuntu 24.04 默认桌面 - Xiao-Le DENG (邓小乐)</title>
+<link rel="stylesheet" type="text/css" href="/css/main.css">
+<link rel="icon" href="/logo/logo.ico" type="image/x-icon">
+</head>
+</aside>
+
+
+<body>
+
+
+<aside data-pagefind-ignore>
+<header>
+<div>
+    <h1><a href="https://xiaoledeng.github.io/" target="_self">Xiao-Le DENG (邓小乐)</a></h1>
+    
+    
+  </div>
+  <nav><a href="/">Home</a><a href="/research/">Research</a><a href="/publications/">Publications</a><a href="/tools/">Tools</a><a href="/dao/">Dao</a><a href="/life/">Life</a><a href="/tags/">Tags</a><a href="/search/">Search</a><a href="/about/">About</a>
+  </nav>
+
+</header>
+
+</aside>
+
+
+
+<main data-pagefind-body>
+<main>
+  <article>
+    <div class="title">
+  <h2 data-pagefind-meta="title" data-pagefind-weight="10">Mac 远程连接 Ubuntu 24.04 默认桌面</h2>
+
+</div>
+
+
+
+<div class="meta">
+  <div><span data-pagefind-meta="date">2026-12-30</span></div>
+  <div data-pagefind-weight="5">
+    <span data-pagefind-filter="tag"><a href="/tags/macos/">#MacOS</a></span>
+    <span data-pagefind-filter="tag"><a href="/tags/unix/">#Unix</a></span>
+    <span data-pagefind-filter="tag"><a href="/tags/ubuntu/">#Ubuntu</a></span>
+    </div>
+  </div>
+
+<div class="content" data-pagefind-body>
+  <h1 id="1-引言">1. 引言</h1>
+<p>使用 macOS 上的 <strong>Windows App</strong> 远程连接 Ubuntu 时，传统的 <code>xrdp</code> + XFCE 方案，常导致默认桌面（GNOME）下安装的软件（如 Chrome ）因会话或密钥环隔离无法打开。</p>
+<p>直接启用 Ubuntu 24.04 原生 <strong>Desktop Sharing</strong>，即可从 Mac mini 和 MacBook Pro 直连默认桌面。</p>
+<h1 id="2-ubuntu-端开启桌面共享">2. Ubuntu 端开启桌面共享</h1>
+<ol>
+<li>
+<p>在默认桌面打开 <strong>Settings → System → Remote Desktop → Desktop Sharing</strong>。</p>
+</li>
+<li>
+<p>打开开关，勾选允许远程控制，记下界面显示的 <strong>User Name</strong> 和 <strong>Password</strong>（远程专用凭据，与系统密码不同）。</p>
+</li>
+<li>
+<p>若之前装过 <code>xrdp</code> 占用 <code>3389</code> 端口，先停用：</p>
+</li>
+</ol>
+<div class="highlight"><pre tabindex="0" style="background-color:#f0f3f3;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo systemctl disable --now xrdp
+</span></span></code></pre></div><ol start="4">
+<li>若开启了 <code>ufw</code> 防火墙，放行 RDP 端口（默认 <code>3389</code>，冲突时可能为 <code>3390</code>）：</li>
+</ol>
+<div class="highlight"><pre tabindex="0" style="background-color:#f0f3f3;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo ufw allow 3389:3390/tcp
+</span></span></code></pre></div><ol start="5">
+<li>检查服务监听状态，确认 <code>gnome-remote-desktop</code> 已运行：</li>
+</ol>
+<div class="highlight"><pre tabindex="0" style="background-color:#f0f3f3;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>ss -tlnp | grep -E <span style="color:#c30">&#39;3389|3390&#39;</span>
+</span></span></code></pre></div><h1 id="3-mac-端连接">3. Mac 端连接</h1>
+<p>在 <strong>Mac mini</strong> 或 <strong>MacBook Pro</strong> 上：</p>
+<ol>
+<li>
+<p>打开 <strong>Windows App</strong>，点击 <strong>+ → Add PC</strong>。</p>
+</li>
+<li>
+<p><strong>PC name</strong> 填写 Ubuntu 的局域网 IPv4 地址（若为 <code>3390</code> 端口则填 <code>IP:3390</code>）。</p>
+</li>
+<li>
+<p>输入第 1 步记下的用户名和密码，证书提示点继续即可进入默认 GNOME 桌面。</p>
+</li>
+</ol>
+<h1 id="4-避坑macbook-pro-报-0x104">4. 避坑：MacBook Pro 报 <code>0x104</code></h1>
+<p>若同局域网下 Mac mini 正常，而 MacBook Pro 提示找不到 PC 并报 <code>Error code: 0x104</code>，通常是 macOS 未放行本地网络权限：</p>
+<ul>
+<li>
+<p>打开 <strong>系统设置 → 隐私与安全性 → 本地网络</strong>，开启 <strong>Windows App</strong> 开关（若列表未出现，先点击一次连接触发申请；切换开关后重启 Windows App）。</p>
+</li>
+<li>
+<p>确认填写的是 IPv4 地址而非主机名，并关闭拦截局域网的 VPN 或代理。</p>
+</li>
+</ul>
+<h1 id="5-小结">5. 小结</h1>
+<ul>
+<li>
+<p>连接 Ubuntu 24.04 默认桌面优先使用原生 <strong>Desktop Sharing</strong>，无需折腾 <code>xrdp</code>。</p>
+</li>
+<li>
+<p>macOS 端出现 <code>0x104</code> 报错时，优先检查 <strong>隐私与安全性 → 本地网络</strong> 权限。</p>
+</li>
+</ul>
+</div>
+
+
+
+
+  </article>
+</main>
+</main>
+
+
+
+<aside data-pagefind-ignore>
+<footer>
+
+<script src="https://sdk.jinrishici.com/v2/browser/jinrishici.js" charset="utf-8"></script>
+<div id="poem_sentence" style="display: inline;"></div> —— <div id="poem_info" style="display: inline;"></div>
+<script type="text/javascript">
+  jinrishici.load(function(result) {
+    var sentence = document.querySelector("#poem_sentence")
+    var info = document.querySelector("#poem_info")
+    sentence.innerHTML = result.data.content
+    info.innerHTML = '【' + result.data.origin.dynasty + '】' + result.data.origin.author + '《' + result.data.origin.title + '》'
+    });
+</script>
+
+  <div>
+    <div>
+      2012 – 2026 © <a href="https://xiaoledeng.github.io">Xiao-Le DENG</a> · Powered by <a href="https://github.com/xiaoledeng/simple-style">Simple Style</a></div>
+  </div>
+</footer>
+
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-1KQQ878L22"></script>
+      <script>
+        var doNotTrack = false;
+        if ( true ) {
+          var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
+          var doNotTrack = (dnt == "1" || dnt == "yes");
+        }
+        if (!doNotTrack) {
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-1KQQ878L22');
+        }
+      </script><script>
+window.onload = function() {
+    var links = document.getElementsByTagName('a');
+    for (var i in links) {
+        if (links[i].nodeType != 1) continue;
+        if (links[i].hostname != '' && links[i].hostname != window.location.hostname) {
+            links[i].className += 'external';
+        }
+    }
+}
+</script>
+
+</aside>
+
+
+</body>
+
+
+</html>
